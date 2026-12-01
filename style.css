@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F0EB;
+    color: #292522;
+}
+html{
+    scroll-behavior: smooth;
+}
+#inicio,#libros,#votacione{
+    scroll-margin-top: 90px;
+}
+.header{
+    background-color: #FFFFFF;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index:1000;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.nombre-biblioteca{
+    font-size: 25px;
+    font-weight: bold;
+    color: #A65F3F;
+    text-decoration: none;
+}
+.navbar-links{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.navbar-links a {
+    text-decoration: none;
+    color: #292522;
+    font-size:20px;
+}
+.botones-nav{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.botones-nav button{
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+.boton-Registrarse{
+    background-color:#A65F3F ;
+    color: #FFFFFF;
+    font-size: 18px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+}
+.boton-IniciarSesion{
+    color: #292522;
+    font-size: 16px;
+    padding: 12px 18px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8C4B9;
+    border-radius: 8px;
+}
+.Portada{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 50px;
+}
+.Portada-contenido{
+    width: 50%;
+}
+.Portada-contenido h1{
+    font-size: 50px;
+    color: #292522;
+    margin-bottom: 20px;
+}
+.Portada-contenido p{
+    font-size: 20px;
+    color: #75685F;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.Portada-contenido a{
+    display: inline-block;
+    text-decoration: none;
+    color: #292522;
+    font-size: 15px;
+    padding: 14px 20px;
+    border:  1px solid #D8C4B9;
+    border-radius: 10px;
+    margin-right: 14px;
+}
+.Portada-imagen{
+    width: 50%;
+}
+.Portada-imagen img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 10%;
+    background-color: #FFFFFF;
+    gap: 42px;
+}
+.footer-explorar,.footer-contacto,.footer-texto{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+footer h3{
+    font-size: 30px;
+    color: #292522;
+}
+footer a{
+    text-decoration: none;
+    color:#75685F;
+    font-size: 17px;
+}
+footer p{
+    color: #75685F;
+    font-size: 16px;
+}
+.seccion-beneficios{
+    padding: 52px 8%;
+    text-align: center;
+}
+.seccion-beneficios h2{
+    font-size: 32px;
+    margin-bottom: 17px;
+}
+.seccion-beneficios p{
+    color: #75685F;
+    margin-bottom: 35px;
+}
+.beneficios{
+    display: flex;
+    justify-content: space-between;
+    gap: 27px;
+}
+.beneficio{
+    background-color: #FFFFFF;
+    padding: 35px 25px;
+    border-radius: 17px;
+    width: 33.33%;
+    border: 1px solid #E8DED6;
+}
+.beneficio h3{
+    margin-bottom: 17px;
+    color: #A65F3F;
+}
+.beneficio p{
+    color: #75685F;
+    line-height: 1.5;
+}
+.catalogo-portada{
+    text-align: center;
+    padding: 60px 8% 30px;
+}
+.catalogo-portada h1{
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+.catalogo-portada p{
+    color: #75685F;
+    font-size: 40px ;
+}
+.catalogo-libros{
+    padding: 42px 8% 72px;
+}
+.contenedor-libros{
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+.card-libro img{
+    width: 100%;
+    height: 232px;
+    object-fit: contain;
+    margin-bottom: 17px;
+}
+.card-libro{
+    background-color: #FFFFFF;
+    padding: 27px;
+    border-radius: 17px;
+    border: 1px solid #E8DED6;
+    width: 33.35%;
+}
+.consultar-libro{
+    display: inline-block;
+    background-color: #A65F3F;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+.info-libro h3{
+    margin-bottom: 14px;
+}
+.info-libro p{
+    margin-bottom: 14px;
+}
+.consultar-libro{
+    margin-top: 10px;
+}
+.titulo-genero{
+    font-size: 52px;
+    color: #E8DED6;
+    margin-bottom: 27px;
+    margin-top: 37px;
+    text-align: center;
+    background-color: #A65F3F;
+}
+.seccion-votaciones{
+    padding: 70px 10%;
+    background-color: #F5F0EB;
+}
+.votaciones-contenido{
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+.votaciones-contenido h2{
+    font-size: 36px;
+    color: #292522;
+    margin-bottom: 20px;
+}
+.votaciones-contenido p{
+    color: #75685F;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 37px;
+}
+.formulario-votacion{
+    background-color: #FFFFFF;
+    padding: 42px;
+    border-radius: 19px;
+    border: 1px solid #E8DED6;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 14px;
+}
+.formulario-votacion label{
+    font-size: 18px;
+    font-weight: bold;
+    color: #292522;
+    margin-top: 10px;
+}
+.formulario-votacion input,.formulario-votacion select,.formulario-votacion textarea{
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #E8DED6;
+    border-radius: 11px;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #292522;
+    background-color: #FFFFFF;
+}
+.formulario-votacion textarea{
+    min-height: 122px;
+    resize: vertical;
+}
+.formulario-votacion input:focus,.formulario-votacion select:focus,.formulario-votacion textarea:focus{
+    outline: none;
+    border-color: #A65F3F;
+}
+.formulario-votacion button{
+    margin-top: 17px;
+    padding: 17px;
+background-color: #A65F3F;
+color: #FFFFFF;
+border: none;
+border-radius: 10px;
+font-size: 18px;
+cursor: pointer;
+}
+.formulario-votacion button:hover{
+    background-color: #75685F;
+}
+.buscador-libros{
+    max-width: 600px;
+    margin: 30px auto;
+}
+.buscador-libros input{
+    width: 100%;
+    padding: 17px;
+    border: 1px solid #E8DED6;
+    border-radius: 20px;
+    font-size: 18px;
+    outline: none;
+}
+.buscador-libros input:focus{
+    border-color: #A65F3F;
+}
+.modal form button{
+    padding: 15px;
+    margin-top: 10px;
+    background-color: #A65F3F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 11px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.fondo-modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(41, 37, 34, 0.65);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.modal{
+    position: relative;
+    background-color:#FFFFFF;
+    width: 100%;
+    max-width: 450px;
+    padding: 37px;
+    border-radius: 19px;
+}
+.modal h2{
+    font-size: 22px;
+    margin-bottom: 14px;
+    text-align: center;
+}
+.modal > p{
+    color: #75685F;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+.cerrar-modal{
+    position: absolute;
+    top: 12px;
+    right: 17px;
+    background: none;
+    border: none;
+    font-size: 32px;
+    color: #75685F;
+    cursor: pointer;
+}
+.modal form label{
+    font-weight: bold;
+}
+.modal form input{
+    padding: 14px;
+    border: 1px solid #E8DED6;
+    border-radius: 11px;
+    font-size: 18px;
+}
+.modal form input:focus{
+    outline: none;
+    border-color:#A65F3F;
+}
+.modal form button{
+    padding: 17px;
+    margin-top: 12px;
+    background-color: #A65F3F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.cambiar-modal a{
+    color: #A65F3F;
+    font-weight: bold;
+    text-decoration: none;
+}
+.modal form{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    width: 100%;
+}
+.modal form label{
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 0;
+}
+.modal form input{
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+.modal form button{
+    width: 100%;
+}
+.modal .cambiar-modal{
+    margin-top: 24px;
+    margin-bottom:0;
+    text-align: center;
+}
+.modal .cambiar-modal a{
+    display: inline-block;
+    color: #A65F3F;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+.modal .cambiar-modal a:hover{
+    text-decoration: underline;
+}
